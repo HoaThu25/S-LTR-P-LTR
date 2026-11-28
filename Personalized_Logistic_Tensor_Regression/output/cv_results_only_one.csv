@@ -1,0 +1,2 @@
+,Test_Accuracy,Test_Recall,Test_Specificity,Test_Precision,Test_F1,Test_AUC,Test_AUCPR,Train_Accuracy,Train_Recall,Train_Specificity,Train_Precision,Train_F1,Train_AUC,Train_AUCPR
+model_lr_0.005_bs_128_regu_0.01,0.754 (0.036),0.469 (0.049),0.765 (0.039),0.069 (0.005),0.121 (0.007),0.681 (0.010),0.091 (0.009),0.748 (0.030),0.489 (0.044),0.758 (0.033),0.071 (0.004),0.123 (0.005),0.688 (0.004),0.086 (0.004)

@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Kết quả 5-Fold Patient-Wise Cross-Validation (Mean $\pm$ Std): Improved S-LTR vs. Adaptive P-LTR}
+\label{tab:cv5_2x2_benchmark}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Mô hình} & \textbf{AUROC ($\uparrow$)} & \textbf{AUPRC ($\uparrow$)} & \textbf{F1 ($\uparrow$)} & \textbf{ECE ($\downarrow$)} & \textbf{Mean $\gamma$} \\
+\midrule
+1. Improved S-LTR (Default) & 0.6709 ± 0.0141 & 0.0869 ± 0.0097 & 0.1328 ± 0.0132 & 0.1845 ± 0.0094 & 0.0000 ± 0.0000 \\
+2. Improved S-LTR (Optuna-TPE) & 0.6785 ± 0.0164 & 0.1024 ± 0.0120 & 0.1298 ± 0.0133 & 0.0044 ± 0.0029 & 0.0000 ± 0.0000 \\
+3. Adaptive P-LTR (Default) & 0.6768 ± 0.0178 & 0.0813 ± 0.0063 & 0.1222 ± 0.0132 & 0.1785 ± 0.0081 & 0.6948 ± 0.0498 \\
+\textbf{4. Adaptive P-LTR (Optuna-TPE)} & \textbf{0.6794 ± 0.0150} & \textbf{0.1058 ± 0.0139} & \textbf{0.1295 ± 0.0114} & \textbf{0.0037 ± 0.0019} & \textbf{0.3021 ± 0.2466} \\
+\bottomrule
+\end{tabular}
+\end{table}
